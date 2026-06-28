@@ -1,0 +1,8 @@
+{
+  "name": "Deadline Tracker",
+  "description": "Track task deadlines and schedule focus time.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

@@ -1,0 +1,134 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;750;900&family=Space+Grotesk:wght@500;700;800;900&family=JetBrains+Mono:wght@400;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  body {
+    background-color: #0c0c0e;
+    @apply text-slate-100 antialiased font-sans selection:bg-amber-500/30 selection:text-amber-100;
+  }
+}
+
+/* Thick borders and flat solid offset shadows */
+.brutal-border {
+  border: 3px solid #000000;
+}
+
+.brutal-shadow-black {
+  box-shadow: 5px 5px 0px 0px #000000;
+}
+
+.brutal-shadow-orange {
+  box-shadow: 5px 5px 0px 0px #FF5500;
+}
+
+.brutal-shadow-green {
+  box-shadow: 5px 5px 0px 0px #10B981;
+}
+
+.brutal-shadow-blue {
+  box-shadow: 5px 5px 0px 0px #3B82F6;
+}
+
+/* Premium Neo buttons with active translate effect */
+.btn-brutal-orange {
+  background-color: #FF5500;
+  color: #FFFFFF;
+  border: 3px solid #000000;
+  box-shadow: 4px 4px 0px 0px #000000;
+  font-family: "Space Grotesk", sans-serif;
+  font-weight: 800;
+  text-transform: uppercase;
+  transition: all 0.1s ease;
+}
+
+.btn-brutal-orange:hover {
+  transform: translate(-1px, -1px);
+  box-shadow: 5px 5px 0px 0px #000000;
+}
+
+.btn-brutal-orange:active {
+  transform: translate(3px, 3px);
+  box-shadow: 1px 1px 0px 0px #000000;
+}
+
+.btn-brutal-white {
+  background-color: #FFFFFF;
+  color: #000000;
+  border: 3px solid #000000;
+  box-shadow: 4px 4px 0px 0px #000000;
+  font-family: "Space Grotesk", sans-serif;
+  font-weight: 800;
+  text-transform: uppercase;
+  transition: all 0.1s ease;
+}
+
+.btn-brutal-white:hover {
+  transform: translate(-1px, -1px);
+  box-shadow: 5px 5px 0px 0px #000000;
+}
+
+.btn-brutal-white:active {
+  transform: translate(3px, 3px);
+  box-shadow: 1px 1px 0px 0px #000000;
+}
+
+.btn-brutal-black {
+  background-color: #000000;
+  color: #FFFFFF;
+  border: 3px solid #FFFFFF;
+  box-shadow: 4px 4px 0px 0px #FF5500;
+  font-family: "Space Grotesk", sans-serif;
+  font-weight: 800;
+  text-transform: uppercase;
+  transition: all 0.1s ease;
+}
+
+.btn-brutal-black:hover {
+  transform: translate(-1px, -1px);
+  box-shadow: 5px 5px 0px 0px #FF5500;
+}
+
+.btn-brutal-black:active {
+  transform: translate(3px, 3px);
+  box-shadow: 1px 1px 0px 0px #FF5500;
+}
+
+/* Custom cards */
+.card-brutal-dark {
+  background-color: #121215;
+  border: 3px solid #000000;
+  box-shadow: 6px 6px 0px 0px #000000;
+  border-radius: 1.25rem;
+}
+
+.card-brutal-white {
+  background-color: #FCFCFD;
+  color: #000000;
+  border: 3px solid #000000;
+  box-shadow: 6px 6px 0px 0px #000000;
+  border-radius: 1.25rem;
+}
+
+.card-brutal-orange {
+  background-color: #FFF2EB;
+  color: #000000;
+  border: 3px solid #000000;
+  box-shadow: 6px 6px 0px 0px #FF5500;
+  border-radius: 1.25rem;
+}
+
+/* Remove scrollbars */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;  /* IE and Edge */
+  scrollbar-width: none;  /* Firefox */
+}
+
